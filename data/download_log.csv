@@ -1,0 +1,474 @@
+SECID,INN,STATUS,FILE_PATH,TIMESTAMP,ERROR_MESSAGE
+ABIO,7702508905,success,./raw/ABIO.zip,2026-04-09 13:23:14,
+ABRD,7727620673,success,./raw/ABRD.zip,2026-04-09 13:23:43,
+AFKS,7703104630,success,./raw/AFKS.zip,2026-04-09 13:24:08,
+AFLT,7712040126,success,./raw/AFLT.zip,2026-03-26 09:26:37,
+AFMC,5717060059,error,,2026-04-13 15:21:51,"Timeout: Message: timeout: Timed out receiving message from renderer: 29.410
+  (Session info: chrome=141.0.7390.107)
+Stacktrace:
+#0 0x5a0ddaa47fea <unknown>
+#1 0x5a0dda4c5d06 <unknown>
+#2 0x5a0dda4adde6 <unknown>
+#3 0x5a0dda4adac9 <unknown>
+#4 0x5a0dda4ab912 <unknown>
+#5 0x5a0dda4ac25f <unknown>
+#6 0x5a0dda4bab33 <unknown>
+#7 0x5a0dda4d421b <unknown>
+#8 0x5a0dda4da9bb <unknown>
+#9 0x5a0dda4ac99d <unknown>
+#10 0x5a0dda4d3f48 <unknown>
+#11 0x5a0dda563ea1 <unknown>
+#12 0x5a0dda53dbe3 <unknown>
+#13 0x5a0dda50a2d2 <unknown>
+#14 0x5a0dda50af91 <unknown>
+#15 0x5a0ddaa0b9e8 <unknown>
+#16 0x5a0ddaa0f84f <unknown>
+#17 0x5a0dda9f2ec9 <unknown>
+#18 0x5a0ddaa103f5 <unknown>
+#19 0x5a0dda9d874f <unknown>
+#20 0x5a0ddaa34cc8 <unknown>
+#21 0x5a0ddaa34ea3 <unknown>
+#22 0x5a0ddaa46f83 <unknown>
+#23 0x765b90c9caa4 <unknown>
+#24 0x765b90d29c6c <unknown>
+"
+AGRT,7401000191,success,./raw/AGRT.zip,2026-04-09 13:33:25,
+AKRN,5321029508,success,./raw/AKRN.zip,2026-04-09 13:33:53,
+ALMZ,7813046950,success,./raw/ALMZ.zip,2026-04-09 13:34:23,
+ALMZP,7813046950,success,./raw/ALMZP.zip,2026-04-09 13:34:48,
+ALRS,1433000147,success,./raw/ALRS.zip,2026-03-26 09:28:17,
+AMEZ,7401000473,success,./raw/AMEZ.zip,2026-04-09 13:35:15,
+ANGE,4201000625,not_found,,2026-04-13 15:22:08,Report for 2025 not found
+APRI,7453326003,success,./raw/APRI.zip,2026-03-26 09:29:12,
+APTK,7722266450,success,./raw/APTK.zip,2026-04-09 13:35:59,
+AQUA,7816430057,success,./raw/AQUA.zip,2026-04-13 15:22:47,
+ARPO,5507028605,success,./raw/ARPO.zip,2026-03-26 09:30:07,
+ARPOP,5507028605,success,./raw/ARPOP.zip,2026-03-26 09:30:32,
+ARSA,7840303927,success,./raw/ARSA.zip,2026-04-09 13:36:41,
+ASSB,3017041554,success,./raw/ASSB.zip,2026-03-26 09:31:13,
+ASTR,7726476459,success,./raw/ASTR.zip,2026-04-09 13:37:06,
+AVAG,5722033117,not_found,,2026-04-13 15:23:02,Report for 2025 not found
+AVAN,7702021163,success,./raw/AVAN.zip,2026-03-26 09:32:08,
+BAZA,9722103241,success,./raw/BAZA.zip,2026-03-26 09:33:08,
+BELU,7705634425,success,./raw/BELU.zip,2026-04-09 13:38:23,
+BGES,2420002597,success,./raw/BGES.zip,2026-03-26 09:34:23,
+BGESP,2420002597,success,./raw/BGESP.zip,2026-03-26 09:34:48,
+BKOG,5320002951,success,./raw/BKOG.zip,2026-04-09 13:39:41,
+BLGH,3125008530,success,./raw/BLGH.zip,2026-03-26 09:35:45,
+BLGHP,3125008530,success,./raw/BLGHP.zip,2026-03-26 09:36:10,
+BLNG,5410102823,success,./raw/BLNG.zip,2026-04-09 13:40:06,
+BLRE,3840001848,not_found,,2026-04-13 15:24:45,Report for 2025 not found
+BLREP,3840001848,not_found,,2026-04-13 15:25:00,Report for 2025 not found
+BMSM,2808001344,success,./raw/BMSM,2026-03-26 09:37:54,
+BMSMP,2808001344,success,./raw/BMSMP,2026-03-26 09:38:19,
+BOGN,6605001321,not_found,,2026-04-13 15:26:10,Report for 2025 not found
+BRAD,6617002344,success,./raw/BRAD.zip,2026-03-26 09:39:17,
+BRSZ,5911013780,success,./raw/BRSZ.zip,2026-04-09 13:42:11,
+BRSZP,5911013780,success,./raw/BRSZP.zip,2026-04-09 13:42:36,
+BSPB,7831000027,success,./raw/BSPB,2026-03-26 09:40:47,
+BSPBP,7831000027,success,./raw/BSPBP,2026-03-26 09:41:12,
+CARM,9704168849,success,./raw/CARM.zip,2026-04-09 13:44:11,
+CBOM,7734202860,not_found,,2026-04-13 15:27:35,Report for 2025 not found
+CENH,7729604395,not_found,,2026-04-13 15:27:50,Report for 2025 not found
+CENHP,7729604395,not_found,,2026-04-13 15:28:06,Report for 2025 not found
+CHGZ,8620003528,success,./raw/CHGZ.zip,2026-04-13 15:28:31,
+CHKZ,7449006184,success,./raw/CHKZ,2026-04-09 13:45:40,
+CHMF,3528000597,success,./raw/CHMF.zip,2026-03-26 09:43:41,
+CHMK,7450001007,success,./raw/CHMK.zip,2026-04-09 13:46:05,
+CNRU,3900031141,success,./raw/CNRU.zip,2026-04-09 13:46:30,
+CNTL,7710146208,success,./raw/CNTL.zip,2026-04-09 13:46:55,
+CNTLP,7710146208,success,./raw/CNTLP.zip,2026-04-09 13:47:27,
+DAHF,2702010564,not_found,,2026-04-13 15:28:46,Report for 2025 not found
+DATA,9717163245,success,./raw/DATA.zip,2026-04-09 13:48:07,
+DELI,9718236471,success,./raw/DELI.zip,2026-03-26 09:45:35,
+DGBZ,6704000505,success,./raw/DGBZ.zip,2026-04-09 13:48:32,
+DGIT,7730259560,success,./raw/DGIT.zip,2026-03-26 09:46:15,
+DGTL,7840116170,not_found,,2026-04-13 15:29:02,Report for 2025 not found
+DIAS,9715302870,success,./raw/DIAS.zip,2026-04-09 13:49:13,
+DIOD,7725024805,success,./raw/DIOD.zip,2026-03-26 09:47:10,
+DOMRF,7729355614,success,./raw/DOMRF.zip,2026-03-26 09:47:35,
+DORS,2127008364,not_found,,2026-04-13 15:29:19,Report for 2025 not found
+DVEC,2723088770,success,./raw/DVEC.zip,2026-03-26 09:48:15,
+DZRD,7114001610,success,./raw/DZRD.zip,2026-04-09 13:49:55,
+DZRDP,7114001610,success,./raw/DZRDP.zip,2026-04-09 13:50:21,
+EELT,7716814300,success,./raw/EELT.zip,2026-04-09 13:50:51,
+ELFV,6671156423,success,./raw/ELFV.zip,2026-03-26 09:49:25,
+ELMT,9703014282,success,./raw/ELMT.zip,2026-04-09 13:51:16,
+ELST,5053000797,success,./raw/ELST.zip,2026-03-26 09:50:05,
+EMGL,5407466122,success,./raw/EMGL.zip,2026-03-26 09:50:30,
+EMGLP,5407466122,success,./raw/EMGLP.zip,2026-03-26 09:50:55,
+ETLN,3900042827,success,./raw/ETLN.zip,2026-04-09 13:51:41,
+EUTR,5029169023,not_found,,2026-04-13 15:29:34,Report for 2025 not found
+FEES,4716016979,success,./raw/FEES.zip,2026-04-09 13:52:21,
+FESH,2540047110,success,./raw/FESH.zip,2026-03-26 09:52:04,
+FIXR,7743462664,not_found,,2026-04-13 15:29:49,Report for 2025 not found
+FLOT,7702060116,success,./raw/FLOT.zip,2026-03-26 09:52:44,
+GAZA,5200000046,not_found,,2026-04-13 15:30:04,Report for 2025 not found
+GAZAP,5200000046,not_found,,2026-04-13 15:30:19,Report for 2025 not found
+GAZC,7726510759,success,./raw/GAZC.zip,2026-03-26 09:53:39,
+GAZP,7736050003,success,./raw/GAZP.zip,2026-03-26 09:54:03,
+GAZS,7726510741,success,./raw/GAZS.zip,2026-03-26 09:54:28,
+GAZT,7705821841,success,./raw/GAZT.zip,2026-04-09 13:53:31,
+GCHE,7718560636,success,./raw/GCHE.zip,2026-03-26 09:55:08,
+GECO,9731078633,success,./raw/GECO.zip,2026-04-09 13:53:57,
+GEMA,7736317497,success,./raw/GEMA.zip,2026-03-26 09:55:48,
+GGOK,5604000700,success,./raw/GGOK,2026-04-09 13:54:22,
+GLRX,9729387137,success,./raw/GLRX.zip,2026-03-26 09:56:28,
+GMKN,8401005730,success,./raw/GMKN,2026-03-26 09:56:53,
+GNYAP,7604140860,not_found,,2026-04-13 15:30:34,Report for 2025 not found
+GPVNP,6315200011,not_found,,2026-04-13 15:30:49,Report for 2025 not found
+GRNT,7804493447,not_found,,2026-04-13 15:31:04,Report for 2025 not found
+GSEN,8608020333,not_found,,2026-04-13 15:31:19,Report for 2025 not found
+GSGZ,7815023475,success,./raw/GSGZ,2026-03-26 09:58:17,
+GSGZP,7815023475,success,./raw/GSGZP,2026-03-26 09:58:42,
+GTRK,9701082537,not_found,,2026-04-13 15:31:52,Report for 2025 not found
+GZAV,7704028125,success,./raw/GZAV.zip,2026-04-09 13:56:24,
+GZAVP,7704028125,success,./raw/GZAVP.zip,2026-04-09 13:56:50,
+GZES,7709105630,success,./raw/GZES.zip,2026-03-26 10:00:09,
+HEAD,3900016369,success,./raw/HEAD.zip,2026-03-26 10:00:34,
+HIMCP,2124009521,success,./raw/HIMCP.zip,2026-04-09 13:57:15,
+HNFG,5047265516,success,./raw/HNFG.zip,2026-04-09 13:57:39,
+HYDR,2460066195,success,./raw/HYDR.zip,2026-03-26 10:01:29,
+HYPR,9705187393,not_found,,2026-04-13 15:32:08,Report for 2025 not found
+IGST,1826000655,success,./raw/IGST.zip,2026-04-09 13:58:20,
+IGSTP,1826000655,success,./raw/IGSTP,2026-04-09 13:58:45,
+IRAO,2320109650,success,./raw/IRAO.zip,2026-03-26 10:02:39,
+IRKT,3807002509,success,./raw/IRKT.zip,2026-03-26 10:03:04,
+IVAT,1683020450,success,./raw/IVAT.zip,2026-04-09 13:59:10,
+IVOG,3730006498,success,./raw/IVOG.zip,2026-04-09 13:59:35,
+IVOGP,3730006498,success,./raw/IVOGP.zip,2026-04-09 14:00:00,
+JNOS,7601001107,success,./raw/JNOS.zip,2026-03-26 10:04:14,
+JNOSP,7601001107,success,./raw/JNOSP.zip,2026-03-26 10:04:38,
+KAZT,6320005915,success,./raw/KAZT.zip,2026-04-09 14:00:26,
+KAZTP,6320005915,success,./raw/KAZTP.zip,2026-04-09 14:00:51,
+KBSB,2308119595,success,./raw/KBSB.zip,2026-03-26 10:05:33,
+KCHE,4100000668,success,./raw/KCHE,2026-03-26 10:05:58,
+KCHEP,4100000668,success,./raw/KCHEP,2026-03-26 10:06:23,
+KEMZP,3305004421,success,./raw/KEMZP.zip,2026-03-26 10:06:48,
+KESK,1101301856,success,./raw/KESK.zip,2026-03-26 10:07:13,
+KESKP,1101301856,success,./raw/KESKP.zip,2026-03-26 10:07:38,
+KFAR,2464010490,success,./raw/KFAR,2026-04-09 14:01:16,
+KFBA,7702336269,success,./raw/KFBA,2026-04-09 14:01:42,
+KGKC,4501122913,success,./raw/KGKC.zip,2026-04-09 14:02:07,
+KGKCP,4501122913,success,./raw/KGKCP.zip,2026-04-09 14:02:34,
+KLGNP,4029001011,not_found,,2026-04-13 15:32:24,Report for 2025 not found
+KLOG,4000000015,not_found,,2026-04-13 15:32:39,Report for 2025 not found
+KLSB,4029030252,success,./raw/KLSB.zip,2026-03-26 10:09:33,
+KLVZ,9731121416,not_found,,2026-04-13 15:32:54,Report for 2025 not found
+KMAZ,1650032058,success,./raw/KMAZ.zip,2026-03-26 10:10:12,
+KMEZ,3305004397,success,./raw/KMEZ.zip,2026-03-26 10:10:37,
+KMTX,1101300281,success,./raw/KMTX.zip,2026-03-26 10:11:02,
+KMTZ,7104002774,success,./raw/KMTZ.zip,2026-04-09 14:03:44,
+KMTZP,7104002774,success,./raw/KMTZP.zip,2026-04-09 14:04:09,
+KOGK,3834002314,success,./raw/KOGK,2026-04-09 14:04:35,
+KRKN,6451114900,not_found,,2026-04-13 15:33:11,Report for 2025 not found
+KRKNP,6451114900,not_found,,2026-04-13 15:33:26,Report for 2025 not found
+KRKOP,6154023009,success,./raw/KRKOP.zip,2026-03-26 10:12:42,
+KRNF,2460002949,not_found,,2026-04-13 15:33:41,Report for 2025 not found
+KRNFP,2460002949,not_found,,2026-04-13 15:33:56,Report for 2025 not found
+KROT,7706043263,success,./raw/KROT.zip,2026-04-09 14:06:04,
+KROTP,7706043263,success,./raw/KROTP.zip,2026-04-09 14:06:29,
+KRSB,2466132221,success,./raw/KRSB.zip,2026-03-26 10:14:06,
+KRSBP,2466132221,success,./raw/KRSBP.zip,2026-03-26 10:14:31,
+KRVA,1659052612,not_found,,2026-04-13 15:34:12,Report for 2025 not found
+KSIN,4501023743,not_found,,2026-04-13 15:34:27,Report for 2025 not found
+KSINP,4501023743,not_found,,2026-04-13 15:34:42,Report for 2025 not found
+KTSB,4401050567,not_found,,2026-04-13 15:34:58,Report for 2025 not found
+KTSBP,4401050567,not_found,,2026-04-13 15:35:14,Report for 2025 not found
+KUNP,2309003018,not_found,,2026-04-13 15:35:30,Report for 2025 not found
+KUNPP,2309003018,not_found,,2026-04-13 15:35:44,Report for 2025 not found
+KUOG,4501003730,success,./raw/KUOG.zip,2026-04-09 14:08:43,
+KUZB,5836900162,success,./raw/KUZB.zip,2026-03-26 10:16:56,
+KZIZ,5024022965,success,./raw/KZIZ.zip,2026-03-26 10:17:21,
+KZIZP,5024022965,success,./raw/KZIZP.zip,2026-03-26 10:17:46,
+KZKMP,1660004878,success,./raw/KZKMP.zip,2026-04-09 14:09:12,
+KZMS,5916000015,success,./raw/KZMS.zip,2026-04-09 14:09:37,
+KZOS,1658008723,success,./raw/KZOS.zip,2026-04-09 14:10:03,
+KZOSP,1658008723,success,./raw/KZOSP.zip,2026-04-09 14:10:28,
+KZRU,4205049090,success,./raw/KZRU.zip,2026-04-09 14:10:53,
+KZSB,4205109214,success,./raw/KZSB.zip,2026-04-09 14:11:21,
+LDNH,5503001024,success,./raw/LDNH.zip,2026-03-26 10:19:40,
+LEAS,9705101614,success,./raw/LEAS.zip,2026-03-26 10:20:05,
+LEGS,7806027191,not_found,,2026-04-13 15:36:00,Report for 2025 not found
+LENT,3906399157,success,./raw/LENT.zip,2026-04-13 15:36:25,
+LEOG,4700000109,success,./raw/LEOG.zip,2026-03-26 10:21:00,
+LIFE,7801075160,not_found,,2026-04-13 15:36:40,Report for 2025 not found
+LKOH,7708004767,success,./raw/LKOH.zip,2026-03-26 10:21:40,
+LMBZ,7729038566,success,./raw/LMBZ.zip,2026-04-09 14:12:36,
+LNZL,3802000096,not_found,,2026-04-13 15:36:56,Report for 2025 not found
+LNZLP,3802000096,not_found,,2026-04-13 15:37:11,Report for 2025 not found
+LPOG,4824003938,success,./raw/LPOG.zip,2026-04-09 14:13:32,
+LPSB,4822001244,success,./raw/LPSB.zip,2026-03-26 10:23:04,
+LSNG,7803002209,success,./raw/LSNG.zip,2026-03-26 10:23:29,
+LSNGP,7803002209,success,./raw/LSNGP.zip,2026-03-26 10:23:54,
+LSRG,7838360491,success,./raw/LSRG.zip,2026-03-26 10:24:19,
+LVHK,7839462305,not_found,,2026-04-13 15:37:27,Report for 2025 not found
+MAGE,4909047148,success,./raw/MAGE.zip,2026-03-26 10:24:59,
+MAGEP,4909047148,success,./raw/MAGEP.zip,2026-03-26 10:25:25,
+MAGN,7414003633,success,./raw/MAGN.zip,2026-03-26 10:25:49,
+MBNK,7702045051,success,./raw/MBNK.zip,2026-04-09 14:14:12,
+MESS,7705654189,not_found,,2026-04-13 15:37:42,Report for 2025 not found
+METZ,6632004667,success,./raw/METZ.zip,2026-04-09 14:14:52,
+METZP,6632004667,success,./raw/METZP.zip,2026-04-09 14:15:18,
+MFGS,8605003932,success,./raw/MFGS.zip,2026-03-26 10:27:14,
+MFGSP,8605003932,success,./raw/MFGSP.zip,2026-03-26 10:27:39,
+MGKL,7707600245,success,./raw/MGKL.zip,2026-04-13 15:38:08,
+MGNT,2309085638,success,./raw/MGNT.zip,2026-04-09 14:15:58,
+MGNZ,5919470019,success,./raw/MGNZ.zip,2026-03-26 10:28:34,
+MGTS,7710016640,success,./raw/MGTS.zip,2026-04-09 14:16:25,
+MGTSP,7710016640,success,./raw/MGTSP.zip,2026-04-09 14:16:51,
+MISB,1215099739,success,./raw/MISB.zip,2026-03-26 10:29:29,
+MISBP,1215099739,success,./raw/MISBP.zip,2026-03-26 10:29:54,
+MMMZ,7414001428,success,./raw/MMMZ.zip,2026-03-26 10:30:19,
+MOEK,7720518494,not_found,,2026-04-13 15:38:24,Report for 2025 not found
+MOEX,7702077840,success,./raw/MOEX.zip,2026-03-26 10:30:59,
+MRKC,6901067107,success,./raw/MRKC.zip,2026-03-26 10:31:25,
+MRKK,2632082033,success,./raw/MRKK.zip,2026-03-26 10:31:50,
+MRKP,5260200603,success,./raw/MRKP.zip,2026-03-26 10:32:15,
+MRKS,2460069527,success,./raw/MRKS.zip,2026-03-26 10:32:40,
+MRKU,6671163413,success,./raw/MRKU.zip,2026-03-26 10:33:05,
+MRKV,6450925977,success,./raw/MRKV.zip,2026-03-26 10:33:30,
+MRKY,6164266561,success,./raw/MRKY.zip,2026-03-26 10:33:55,
+MRKZ,7802312751,success,./raw/MRKZ.zip,2026-03-26 10:34:20,
+MRSB,1326192645,success,./raw/MRSB.zip,2026-04-09 14:17:32,
+MSNG,7705035012,not_found,,2026-04-13 15:38:39,Report for 2025 not found
+MSRS,5036065113,success,./raw/MSRS.zip,2026-03-26 10:35:15,
+MSTS,8617001665,not_found,,2026-04-13 15:38:54,Report for 2025 not found
+MSTT,7701045732,success,./raw/MSTT.zip,2026-04-09 14:18:28,
+MTLR,7703370008,success,./raw/MTLR.zip,2026-04-09 14:18:54,
+MTLRP,7703370008,success,./raw/MTLRP.zip,2026-04-09 14:19:20,
+MTPV,2709001590,not_found,,2026-04-13 15:39:09,Report for 2025 not found
+MTPVP,2709001590,not_found,,2026-04-13 15:39:24,Report for 2025 not found
+MTSS,7740000076,not_found,,2026-04-13 15:39:39,Report for 2025 not found
+MTVG,5029006702,success,./raw/MTVG.zip,2026-03-26 10:37:25,
+MVID,7707602010,not_found,,2026-04-13 15:39:54,Report for 2025 not found
+MYNT,5193102164,not_found,,2026-04-13 15:40:09,Report for 2025 not found
+MYNTP,5193102164,not_found,,2026-04-13 15:40:24,Report for 2025 not found
+NAUK,7714005350,not_found,,2026-04-13 15:40:39,Report for 2025 not found
+NBAMP,2508007948,not_found,,2026-04-13 15:40:54,Report for 2025 not found
+NKES,5321037717,not_found,,2026-04-13 15:41:26,Report for 2025 not found
+NKHP,2315014748,success,./raw/NKHP.zip,2026-03-26 10:39:37,
+NKNC,1651000010,success,./raw/NKNC.zip,2026-04-09 14:22:18,
+NKNCP,1651000010,success,./raw/NKNCP.zip,2026-04-09 14:22:43,
+NKSH,1651000027,success,./raw/NKSH.zip,2026-03-26 10:40:32,
+NLMK,4823006703,success,./raw/NLMK.zip,2026-04-09 14:23:08,
+NMTP,2315004404,success,./raw/NMTP.zip,2026-04-09 14:23:34,
+NNSB,5260148520,success,./raw/NNSB.zip,2026-03-26 10:41:27,
+NNSBP,5260148520,success,./raw/NNSBP.zip,2026-03-26 10:41:52,
+NOLE,2315014794,success,./raw/NOLE.zip,2026-03-26 10:42:16,
+NOMP,2315012204,success,./raw/NOMP.zip,2026-03-26 10:42:41,
+NOMPP,2315012204,success,./raw/NOMPP.zip,2026-03-26 10:43:07,
+NOVG,5321039753,not_found,,2026-04-13 15:41:42,Report for 2025 not found
+NPOF,7726019607,not_found,,2026-04-13 15:41:57,Report for 2025 not found
+NSVZ,7714716995,success,./raw/NSVZ.zip,2026-04-09 14:24:30,
+NTZL,5261001745,success,./raw/NTZL,2026-03-26 10:44:16,
+NVTK,6316031581,not_found,,2026-04-13 15:42:12,Report for 2025 not found
+OBNE,8602016394,success,./raw/OBNE.zip,2026-03-26 10:44:56,
+OBNEP,8602016394,success,./raw/OBNEP.zip,2026-03-26 10:45:22,
+OGKB,2607018122,not_found,,2026-04-13 15:42:26,Report for 2025 not found
+OMOG,5503002042,success,./raw/OMOG.zip,2026-04-09 14:25:25,
+OMZZP,6663059899,success,./raw/OMZZP.zip,2026-03-26 10:46:16,
+ORFE,5615002700,success,./raw/ORFE.zip,2026-03-26 10:46:41,
+ORGN,4221000630,success,./raw/ORGN.zip,2026-03-26 10:47:06,
+OZON,3900045916,success,./raw/OZON.zip,2026-03-26 10:47:31,
+OZPH,6320080729,success,./raw/OZPH.zip,2026-04-09 14:25:51,
+PAZA,5252000350,success,./raw/PAZA.zip,2026-04-09 14:26:16,
+PBDT,1501000010,not_found,,2026-04-13 15:42:42,Report for 2025 not found
+PDNZ,6625004698,success,./raw/PDNZ.zip,2026-04-09 14:26:58,
+PHOR,7736216869,success,./raw/PHOR.zip,2026-03-26 10:48:56,
+PIKK,7713011336,success,./raw/PIKK.zip,2026-03-26 10:49:21,
+PLUS,9721231748,success,./raw/PLUS,2026-04-09 14:27:23,
+PLZL,7703389295,success,./raw/PLZL.zip,2026-03-26 10:50:01,
+PMSB,5904123809,success,./raw/PMSB.zip,2026-04-09 14:27:48,
+PMSBP,5904123809,success,./raw/PMSBP.zip,2026-04-09 14:28:13,
+POSI,9718077239,success,./raw/POSI.zip,2026-04-09 14:28:39,
+PRFN,7447014976,not_found,,2026-04-13 15:42:57,Report for 2025 not found
+PRIM,2508018932,not_found,,2026-04-13 15:43:15,Report for 2025 not found
+PRMB,2536020789,not_found,,2026-04-13 15:43:30,Report for 2025 not found
+PRMD,9702034818,success,./raw/PRMD.zip,2026-04-09 14:29:49,
+PTKN,4707061929,not_found,,2026-04-13 15:43:45,Report for 2025 not found
+RAES,5406291470,success,./raw/RAES.zip,2026-03-26 10:52:26,
+RAGR,5003077160,success,./raw/RAGR.zip,2026-03-26 10:52:51,
+RASP,4214002316,success,./raw/RASP.zip,2026-04-09 14:30:33,
+RBCM,7728547955,success,./raw/RBCM.zip,2026-04-09 14:30:59,
+RBTY,9729341365,not_found,,2026-04-13 15:44:00,Report for 2025 not found
+RDRB,7718011918,success,./raw/RDRB.zip,2026-04-09 14:31:42,
+RENI,7725497022,success,./raw/RENI.zip,2026-03-26 10:54:16,
+RGSS,7707067683,success,./raw/RGSS,2026-03-26 10:54:41,
+RKKE,5018033937,success,./raw/RKKE.zip,2026-03-26 10:55:06,
+RNCU,4500000013,not_found,,2026-04-13 15:44:15,Report for 2025 not found
+RNCUP,4500000013,not_found,,2026-04-13 15:44:31,Report for 2025 not found
+RNFT,7717133960,success,./raw/RNFT,2026-03-26 10:56:00,
+ROLO,7706774915,success,./raw/ROLO.zip,2026-04-09 14:32:43,
+ROSN,7706107510,success,./raw/ROSN.zip,2026-04-13 15:44:56,
+ROST,7722514880,not_found,,2026-04-13 15:45:11,Report for 2025 not found
+RTBGP,6163000368,success,./raw/RTBGP.zip,2026-03-26 10:57:11,
+RTGZ,6163000368,success,./raw/RTGZ.zip,2026-03-26 10:57:36,
+RTKM,7707049388,success,./raw/RTKM.zip,2026-03-26 10:58:01,
+RTKMP,7707049388,success,./raw/RTKMP.zip,2026-03-26 10:58:26,
+RTLM,6166010558,success,./raw/RTLM.zip,2026-03-26 10:58:51,
+RTLMP,6166010558,success,./raw/RTLMP.zip,2026-03-26 10:59:16,
+RTSB,6168002922,success,./raw/RTSB.zip,2026-03-26 10:59:41,
+RTSBP,6168002922,success,./raw/RTSBP.zip,2026-03-26 11:00:06,
+RUAL,3906394938,success,./raw/RUAL.zip,2026-03-26 11:00:31,
+RUSI,7704081545,success,./raw/RUSI.zip,2026-04-09 14:33:40,
+RYAZP,6227004160,not_found,,2026-04-13 15:45:27,Report for 2025 not found
+RZOG,6230006061,success,./raw/RZOG.zip,2026-04-09 14:34:23,
+RZSB,6229049014,success,./raw/RZSB.zip,2026-03-26 11:01:41,
+SAGO,6315222985,success,./raw/SAGO.zip,2026-03-26 11:02:06,
+SAGOP,6315222985,success,./raw/SAGOP.zip,2026-03-26 11:02:30,
+SARE,6450014808,success,./raw/SARE.zip,2026-03-26 11:02:55,
+SAREP,6450014808,success,./raw/SAREP.zip,2026-03-26 11:03:20,
+SARN,6452034165,not_found,,2026-04-13 15:45:42,Report for 2025 not found
+SARNP,6452034165,not_found,,2026-04-13 15:45:58,Report for 2025 not found
+SBEN,5407025576,success,./raw/SBEN.zip,2026-04-09 14:35:20,
+SBENP,5407025576,success,./raw/SBENP.zip,2026-04-09 14:35:47,
+SBER,7707083893,success,./raw/SBER.zip,2026-03-26 11:04:45,
+SBERP,7707083893,success,./raw/SBERP.zip,2026-03-26 11:05:10,
+SBPL,5612042824,success,./raw/SBPL.zip,2026-03-26 11:05:35,
+SELG,1402047184,success,./raw/SELG.zip,2026-04-09 14:36:13,
+SEMP,2901008432,success,./raw/SEMP.zip,2026-04-09 14:36:39,
+SEMPP,2901008432,success,./raw/SEMPP.zip,2026-04-09 14:37:04,
+SFIN,6164077483,success,./raw/SFIN.zip,2026-03-26 11:06:45,
+SGAZ,6451114530,not_found,,2026-04-13 15:46:13,Report for 2025 not found
+SGMA,7702336131,not_found,,2026-04-13 15:46:27,Report for 2025 not found
+SGZH,9703024202,not_found,,2026-04-13 15:46:42,Report for 2025 not found
+SIBN,5504036333,success,./raw/SIBN.zip,2026-04-09 14:38:16,
+SKAI,3437000078,not_found,,2026-04-13 15:46:57,Report for 2025 not found
+SKBP,5919470121,not_found,,2026-04-13 15:47:13,Report for 2025 not found
+SKCM,3437000021,not_found,,2026-04-13 15:47:28,Report for 2025 not found
+SLAV,7707017509,success,./raw/SLAV.zip,2026-03-26 11:08:55,
+SLEN,6500000024,success,./raw/SLEN.zip,2026-03-26 11:09:20,
+SMLT,9731004688,success,./raw/SMLT.zip,2026-04-09 14:39:33,
+SMNF,6730017336,not_found,,2026-04-13 15:47:43,Report for 2025 not found
+SMNFP,6730017336,not_found,,2026-04-13 15:47:58,Report for 2025 not found
+SMOG,6731011930,not_found,,2026-04-13 15:48:13,Report for 2025 not found
+SNFG,6450011500,success,./raw/SNFG,2026-03-26 11:10:45,
+SNFGP,6450011500,success,./raw/SNFGP,2026-03-26 11:11:10,
+SNGS,8602060555,success,./raw/SNGS.zip,2026-04-09 14:40:43,
+SNGSP,8602060555,success,./raw/SNGSP.zip,2026-04-09 14:41:08,
+SOFL,7736227885,success,./raw/SOFL.zip,2026-04-09 14:41:34,
+SPBE,7801268965,success,./raw/SPBE,2026-04-09 14:41:59,
+SROG,6454002828,not_found,,2026-04-13 15:48:30,Report for 2025 not found
+STGR,2617001329,not_found,,2026-04-13 15:48:45,Report for 2025 not found
+STKG,2635014240,success,./raw/STKG.zip,2026-04-09 14:42:58,
+STKGP,2635014240,success,./raw/STKGP.zip,2026-04-09 14:43:23,
+STSB,2626033550,success,./raw/STSB.zip,2026-04-09 14:43:49,
+STSBP,2626033550,success,./raw/STSBP.zip,2026-04-09 14:44:15,
+SUMZ,6627001318,success,./raw/SUMZ.zip,2026-04-09 14:44:40,
+SVAV,3528079131,success,./raw/SVAV,2026-04-09 14:45:05,
+SVCB,4401116480,success,./raw/SVCB.zip,2026-04-09 14:45:32,
+SVET,7814693830,not_found,,2026-04-13 15:49:01,Report for 2025 not found
+SVETP,7814693830,not_found,,2026-04-13 15:49:18,Report for 2025 not found
+SVFR,7702059030,not_found,,2026-04-13 15:49:34,Report for 2025 not found
+SVOG,6660004997,not_found,,2026-04-13 15:49:48,Report for 2025 not found
+TASB,6829010210,success,./raw/TASB.zip,2026-03-26 11:15:49,
+TASBP,6829010210,success,./raw/TASBP.zip,2026-03-26 11:16:14,
+TATN,1644003838,success,./raw/TATN.zip,2026-03-26 11:16:39,
+TATNP,1644003838,success,./raw/TATNP.zip,2026-03-26 11:17:04,
+TERL,2528000813,success,./raw/TERL.zip,2026-04-09 14:47:03,
+TGKA,7841312071,not_found,,2026-04-13 15:50:05,Report for 2025 not found
+TGKB,7606053324,success,./raw/TGKB.zip,2026-03-26 11:17:59,
+TGKBP,7606053324,success,./raw/TGKBP.zip,2026-03-26 11:18:24,
+TGKJ,7203162698,success,./raw/TGKJ,2026-04-09 14:47:43,
+TGKN,7534018889,success,./raw/TGKN.zip,2026-04-13 15:50:30,
+TLNP,7107036789,not_found,,2026-04-13 15:50:45,Report for 2025 not found
+TLNPP,7107036789,not_found,,2026-04-13 15:51:00,Report for 2025 not found
+TMTP,2322001997,success,./raw/TMTP.zip,2026-03-26 11:19:49,
+TNAO,7710140679,success,./raw/TNAO.zip,2026-04-09 14:48:55,
+TNFP,1644009854,success,./raw/TNFP.zip,2026-04-09 14:49:20,
+TNFPP,1644009854,success,./raw/TNFPP.zip,2026-04-09 14:49:46,
+TNSE,7705541227,success,./raw/TNSE.zip,2026-03-26 11:20:59,
+TNYA,7604138678,not_found,,2026-04-13 15:51:15,Report for 2025 not found
+TNYAP,7604138678,not_found,,2026-04-13 15:51:30,Report for 2025 not found
+TOGZ,6832003117,success,./raw/TOGZ,2026-04-09 14:50:42,
+TORS,7017114672,success,./raw/TORS.zip,2026-03-26 11:22:09,
+TORSP,7017114672,success,./raw/TORSP.zip,2026-03-26 11:22:35,
+TRMK,7710373095,success,./raw/TRMK.zip,2026-03-26 11:22:59,
+TRNFP,7706061801,success,./raw/TRNFP.zip,2026-04-09 14:51:09,
+TTLK,1681000024,success,./raw/TTLK.zip,2026-03-26 11:23:39,
+TTMZ,7611000399,success,./raw/TTMZ.zip,2026-03-26 11:24:04,
+TTMZP,7611000399,success,./raw/TTMZP.zip,2026-03-26 11:24:29,
+TUMN,7203001556,not_found,,2026-04-13 15:51:46,Report for 2025 not found
+TUMNP,7203001556,not_found,,2026-04-13 15:52:03,Report for 2025 not found
+TUOG,7107029245,not_found,,2026-04-13 15:52:19,Report for 2025 not found
+TVEO,6900000364,not_found,,2026-04-13 15:52:54,Report for 2025 not found
+TYPM,6229009163,success,./raw/TYPM,2026-04-09 14:52:55,
+TYPMP,6229009163,success,./raw/TYPMP,2026-04-09 14:53:22,
+TZEP,6829000109,success,./raw/TZEP.zip,2026-03-26 11:26:42,
+TZEPP,6829000109,success,./raw/TZEPP.zip,2026-03-26 11:27:06,
+UDMN,1831034040,not_found,,2026-04-13 15:53:09,Report for 2025 not found
+UELM,6606003385,success,./raw/UELM.zip,2026-04-09 14:54:03,
+UGLD,7424024375,success,./raw/UGLD.zip,2026-04-09 14:54:48,
+UKUZ,4214000608,success,./raw/UKUZ.zip,2026-04-09 14:55:13,
+ULEN,7327012462,success,./raw/ULEN,2026-04-09 14:55:38,
+ULENP,7327012462,success,./raw/ULENP,2026-04-09 14:56:04,
+UNAC,7708619320,success,./raw/UNAC.zip,2026-03-26 11:29:19,
+UNKL,5613000143,success,./raw/UNKL.zip,2026-04-09 14:56:30,
+UPRO,8602067092,success,./raw/UPRO.zip,2026-04-09 14:56:55,
+URAG,6603001252,success,./raw/URAG.zip,2026-03-26 11:30:14,
+URAL,6608003013,success,./raw/URAL.zip,2026-04-09 14:57:20,
+URKZ,7420000133,success,./raw/URKZ.zip,2026-04-09 14:57:45,
+UTAR,7204002873,success,./raw/UTAR.zip,2026-04-09 14:58:32,
+UWGN,7705522866,not_found,,2026-04-13 15:54:01,Report for 2025 not found
+VARN,8609002880,success,./raw/VARN.zip,2026-03-26 11:31:56,
+VARNP,8609002880,success,./raw/VARNP.zip,2026-03-26 11:32:21,
+VAZZP,3435000467,success,./raw/VAZZP.zip,2026-04-09 14:59:20,
+VDOK,6908000292,success,./raw/VDOK.zip,2026-04-09 14:59:45,
+VFLT,5260902190,success,./raw/VFLT.zip,2026-04-09 15:00:10,
+VFLTP,5260902190,success,./raw/VFLTP.zip,2026-04-09 15:00:36,
+VGSB,3445071523,success,./raw/VGSB,2026-03-26 11:33:45,
+VGSBP,3445071523,success,./raw/VGSBP,2026-03-26 11:34:11,
+VJGZ,8609000160,not_found,,2026-04-13 15:54:16,Report for 2025 not found
+VJGZP,8609000160,not_found,,2026-04-13 15:54:31,Report for 2025 not found
+VLHZ,3302000669,not_found,,2026-04-13 15:54:47,Report for 2025 not found
+VLOG,3328101380,success,./raw/VLOG.zip,2026-04-09 15:01:47,
+VMTP,2504000204,success,./raw/VMTP.zip,2026-03-26 11:35:35,
+VNIP,6455010081,success,./raw/VNIP.zip,2026-03-26 11:36:00,
+VNIPP,6455010081,success,./raw/VNIPP.zip,2026-03-26 11:36:26,
+VOAD,3525011978,success,./raw/VOAD.zip,2026-04-09 15:02:12,
+VOGZ,3664000885,success,./raw/VOGZ.zip,2026-04-09 15:02:38,
+VRSB,3663050467,success,./raw/VRSB.zip,2026-03-26 11:37:20,
+VRSBP,3663050467,success,./raw/VRSBP.zip,2026-03-26 11:37:45,
+VSBL,9704241263,not_found,,2026-04-13 15:55:03,Report for 2025 not found
+VSEH,3300010559,success,./raw/VSEH.zip,2026-03-26 11:38:25,
+VSMO,6607000556,success,./raw/VSMO.zip,2026-04-09 15:03:20,
+VSYD,4704012874,success,./raw/VSYD,2026-03-26 11:39:05,
+VSYDP,4704012874,success,./raw/VSYDP,2026-03-26 11:39:30,
+VTBR,7702070139,success,./raw/VTBR.zip,2026-03-26 11:39:55,
+VTGK,6315376946,success,./raw/VTGK.zip,2026-03-26 11:40:20,
+WTCM,7703034574,success,./raw/WTCM.zip,2026-03-26 11:40:45,
+WTCMP,7703034574,success,./raw/WTCMP.zip,2026-03-26 11:41:10,
+WUSH,9703103060,not_found,,2026-04-13 15:55:18,Report for 2025 not found
+X5,9722079341,success,./raw/X5.zip,2026-03-26 11:41:50,
+YAKG,1435032049,not_found,,2026-04-13 15:55:33,Report for 2025 not found
+YDEX,3900019850,success,./raw/YDEX.zip,2026-03-26 11:42:30,
+YKEN,1435028701,success,./raw/YKEN.zip,2026-03-26 11:42:55,
+YKENP,1435028701,success,./raw/YKENP.zip,2026-03-26 11:43:20,
+YROG,7604012347,not_found,,2026-04-13 15:55:51,Report for 2025 not found
+YRSB,7606052264,success,./raw/YRSB,2026-03-26 11:44:00,
+YRSBP,7606052264,success,./raw/YRSBP,2026-03-26 11:44:25,
+ZAYM,5406836941,success,./raw/ZAYM.zip,2026-03-26 11:44:50,
+ZHDY,1435073060,not_found,,2026-04-13 15:56:05,Report for 2025 not found
+ZILL,7725043886,success,./raw/ZILL.zip,2026-04-09 15:04:52,
+ZILLP,7725043886,success,./raw/ZILLP.zip,2026-04-09 15:05:18,
+ZSGP,7203001796,not_found,,2026-04-13 15:56:21,Report for 2025 not found
+ZSGPP,7203001796,not_found,,2026-04-13 15:56:36,Report for 2025 not found
+ZVEZ,7811038760,success,./raw/ZVEZ.zip,2026-03-26 11:46:29,
+BNGF,275009544,company_not_found,,2026-04-13 15:25:55,Company not found by INN: 275009544
+BRZL,323027345,company_not_found,,2026-04-13 15:26:27,Company not found by INN: 323027345
+BRZLP,323027345,company_not_found,,2026-04-13 15:26:45,Company not found by INN: 323027345
+BTST,317000144,company_not_found,,2026-04-13 15:27:03,Company not found by INN: 317000144
+BTSTP,317000144,company_not_found,,2026-04-13 15:27:20,Company not found by INN: 317000144
+GSRB,278030985,company_not_found,,2026-04-13 15:31:37,Company not found by INN: 278030985
+NFAZ,264004103,company_not_found,,2026-04-13 15:41:11,Company not found by INN: 264004103
+TUZA,269008334,company_not_found,,2026-04-13 15:52:38,Company not found by INN: 269008334
+UFOSP,277014204,company_not_found,,2026-04-13 15:53:28,Company not found by INN: 277014204
+USBN,274062111,company_not_found,,2026-04-13 15:53:46,Company not found by INN: 274062111
+BANE,274051582,company_not_found,,2026-04-13 15:23:19,Company not found by INN: 274051582
+BANEP,274051582,company_not_found,,2026-04-13 15:23:37,Company not found by INN: 274051582
+BESK,276143694,company_not_found,,2026-04-13 15:23:55,Company not found by INN: 276143694
+BESKP,276143694,company_not_found,,2026-04-13 15:24:12,Company not found by INN: 276143694
+BISVP,274018377,company_not_found,,2026-04-13 15:24:30,Company not found by INN: 274018377
+BMKK,256006322,company_not_found,,2026-04-13 15:25:18,Company not found by INN: 256006322
+BMKKP,256006322,company_not_found,,2026-04-13 15:25:36,Company not found by INN: 256006322

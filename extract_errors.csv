@@ -1,0 +1,12 @@
+SECID,STATUS,FILES_COUNT,OUTPUT_PATH,FILES_LIST
+RNFT,error,0,,Failed the read enough data: req=65536 got=91
+TYPMP,error,0,,Failed the read enough data: req=65536 got=82
+TGKJ,error,0,,Failed the read enough data: req=65536 got=128
+KFAR,error,0,,Failed the read enough data: req=65536 got=64
+NTZL,error,0,,Failed the read enough data: req=65536 got=108
+SNFGP,error,0,,Failed the read enough data: req=65536 got=135
+SNFG,error,0,,Failed the read enough data: req=65536 got=135
+TOGZ,error,0,,Failed the read enough data: req=65536 got=60
+TYPM,error,0,,Failed the read enough data: req=65536 got=82
+KFBA,error,0,,Failed the read enough data: req=65536 got=117
+VSMO,error,0,,That compression method is not supported

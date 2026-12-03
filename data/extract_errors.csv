@@ -1,0 +1,5 @@
+SECID,STATUS,FILES_COUNT,OUTPUT_PATH,FILES_LIST
+RNFT,error,0,,Failed the read enough data: req=65536 got=91
+NTZL,error,0,,Failed the read enough data: req=65536 got=108
+SNFGP,error,0,,Failed the read enough data: req=65536 got=135
+SNFG,error,0,,Failed the read enough data: req=65536 got=135

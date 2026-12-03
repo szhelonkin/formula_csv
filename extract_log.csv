@@ -1,0 +1,177 @@
+SECID,STATUS,FILES_COUNT,OUTPUT_PATH,FILES_LIST
+YDEX,success,1,./rep/YDEX.pdf,МКПАО_Яндекс_Бухгалтерская_отчетность_2025.pdf
+SBPL,merged,6,./rep/SBPL.pdf,АО ЭнергосбыТ Плюс ББ_2025.pdf; АО ЭнергосбыТ Плюс ОДДС_2025.pdf; АО ЭнергосбыТ Плюс ОИК_2025.pdf; АО ЭнергосбыТ Плюс ОФР_2025.pdf; АО ЭнергосбыТ Плюс_АЗ_2025.pdf; АО ЭнергосбыТ Плюс_ПЗ_2025.pdf
+DOMRF,success,1,./rep/DOMRF.pdf,Обобщенная БФО ДОМ.РФ 2025.pdf
+RZSB,success,1,./rep/RZSB.pdf,Аудитоское заключение  ПАО РЭСК 2025.pdf
+SAGO,success,1,./rep/SAGO.pdf,Бухгалтерская (финансовая) отчетность (годовая) за 2025 г..pdf
+VTBR,success,1,./rep/VTBR.pdf,Bank_VTB_RSBU_010126.pdf
+TASBP,success,1,./rep/TASBP.pdf,Отчетность за 12 мес 2025г.pdf
+LKOH,success,1,./rep/LKOH.pdf,БФО ПАО ЛУКОЙЛ РСБУ 2025.pdf
+KMEZ,success,1,./rep/KMEZ.pdf,АЗ_2010240600_31122025.pdf
+WTCMP,success,1,./rep/WTCMP.pdf,Годовая бухгалтерская отчетность за 2025 года и аудиторское заключение.pdf
+ZAYM,success,1,./rep/ZAYM.pdf,ПАО МКК Займер_АЗ ОСБУ 2025.pdf
+LSNGP,success,1,./rep/LSNGP.pdf,ГОДОВАЯ БУХГАЛТЕРСКАЯ (ФИНАНСОВАЯ) ОТЧЕТНОСТЬ ЗА 2025 ГОД_.pdf
+LDNH,success,1,./rep/LDNH.pdf,АЗ ОАО Сладонеж 2025 год_compressed.pdf
+MGNZ,success,1,./rep/MGNZ.pdf,СМЗ финал.pdf
+SBERP,success,1,./rep/SBERP.pdf,РПБУ_Сбер_12м2025.pdf
+VNIP,success,1,./rep/VNIP.pdf,АЗ+Бухотчтеность АО ВНИПИгаздобыча за 2025 год.pdf
+NOLE,success,1,./rep/NOLE.pdf,Бухгалтерская (финансовая) отчетность и аудиторское заключение_2025.pdf
+KRSB,success,1,./rep/KRSB.pdf,БО_ПАО Красноярскэнергосбыт 2025 (1).pdf
+VGSBP,success,1,./rep/VGSBP.pdf,Волгоградэнергосбыт 2.pdf
+RNFT,error,0,,Failed the read enough data: req=65536 got=91
+RTKM,empty,0,,
+RAES,success,1,./rep/RAES.pdf,АО РЭС_ГБО_2025_c_АЗ.pdf
+TGKB,success,1,./rep/TGKB.pdf,breport_2025-12-31.pdf
+GMKN,success,1,./rep/GMKN.pdf,Отчетность ПАО ГМК Норильский никель РСБУ 2025.pdf
+NOMPP,success,1,./rep/NOMPP.pdf,Годовая бухгалтерская отчетность Новошип РСБУ 2025.pdf
+VRSB,success,1,./rep/VRSB.pdf,Аудиторское заключение и Годовая бухгалтерская отчетность за 2025_.pdf
+TTMZP,success,1,./rep/TTMZP.pdf,"Тутаевский моторный завод,ПАО_2025_АЗ бух.отчет.pdf"
+ASSB,success,1,./rep/ASSB.pdf,Бухотчетность.pdf
+RENI,success,1,./rep/RENI.pdf,ОСБУ_ГРС_2025.pdf
+EMGL,success,1,./rep/EMGL.pdf,ГБО с АЗ_ЭМ_2025.pdf
+DVEC,success,1,./rep/DVEC.pdf,ГБО ДЭК_2025_АЗ.pdf
+RTGZ,success,1,./rep/RTGZ.pdf,АЗ_Газпром_газораспределение_Ростов-на-Дону-2025.pdf
+ARPO,success,1,./rep/ARPO.pdf,Аудиторское заключение.pdf
+WTCM,success,1,./rep/WTCM.pdf,Годовая бухгалтерская отчетность за 2025 года и аудиторское заключение.pdf
+BMSMP,merged,3,./rep/BMSMP.pdf,АЗ и отчетность_АО БСМ 2025_18.03_compressed.pdf; АО_БСМ_ГБО_Формы 1- 4_11.03.2026_compressed.pdf; АО_БСМ_Пояснения_11.03.2026_compressed.pdf
+BSPBP,success,1,./rep/BSPBP.pdf,БСПБ РПБУ 2025 c аудиторским заключением.pdf
+MAGEP,success,1,./rep/MAGEP.pdf,АЗ МЭ 2025_final.pdf
+X5,success,1,./rep/X5.pdf,Аудиторское заключение_КЦ ИКС 5_РСБУ_2025.pdf
+YRSBP,success,1,./rep/YRSBP.pdf,Ярославль бухгалтерская отчетность 2025 год.pdf
+GLRX,success,1,./rep/GLRX.pdf,ПАО Глоракс_АЗ 2025.pdf
+DIOD,success,1,./rep/DIOD.pdf,АЗ_ДИОД_А2025_БФО_16.03.2026.pdf
+OBNEP,success,1,./rep/OBNEP.pdf,Отчетность по РСБУ за 12 мес.2025 ОНГГ.pdf
+TRMK,success,1,./rep/TRMK.pdf,Аудиторское заключение ТМК РСБУ 2025_рус_финал.pdf
+KEMZP,merged,8,./rep/KEMZP.pdf,АЗ 9582-1011.pdf; Пояснения_2025.pdf; Ф1_12_2025_07597662.pdf; Ф2_12_2025_07597662.pdf; Ф3_12_2025_07597662.pdf; Ф4_12_2025_07597662.pdf; Ф6_12_2025_07597662.pdf; п.4.7 2025.PDF
+MISB,success,1,./rep/MISB.pdf,Бухгалтерская отчетность за 2025 г..pdf
+RTBGP,success,1,./rep/RTBGP.pdf,АЗ_Газпром_газораспределение_Ростов-на-Дону-2025.pdf
+VRSBP,success,1,./rep/VRSBP.pdf,Аудиторское заключение и Годовая бухгалтерская отчетность за 2025_.pdf
+CHMF,success,1,./rep/CHMF.pdf,FS_31122025.pdf
+KLSB,success,1,./rep/KLSB.pdf,Аудиторское заключение_КСК_РСБУ_2025_финал.pdf
+KMAZ,success,1,./rep/KMAZ.pdf,Аудиторское заключение_ПАО КАМАЗ_РСБУ_2025.pdf
+VMTP,success,1,./rep/VMTP.pdf,Годовая бухгалтерская отчетность ВМТП с АЗ на 31.12.2025.pdf
+ELFV,success,1,./rep/ELFV.pdf,Бухгалтерская отчетность и АЗ_ПАО ЭЛ5-Энерго_РСБУ_2025.PDF
+GAZC,success,1,./rep/GAZC.pdf,ЗАКЛЮЧЕНИЕ _ГАЗКОН_2025.pdf
+MRKY,success,1,./rep/MRKY.pdf,Аудиторское заключение_РСБУ_РСЮ_2025_финал.pdf
+NNSB,success,1,./rep/NNSB.pdf,Бухгалтерская отчетность_31122025 АЗ.pdf
+KCHEP,success,1,./rep/KCHEP.pdf,2512 КЧЭ ПЗ_final.pdf
+GSGZP,success,1,./rep/GSGZP.pdf,Годовая бухгалтерская отчетность за 2025 год.pdf
+MRKZ,success,1,./rep/MRKZ.pdf,Россети СЗ РСБУ 2025.pdf
+ZVEZ,success,1,./rep/ZVEZ.pdf,Бухгалтерская (финансовая) отчетность (годовая) за 2025 г..pdf
+KCHE,success,1,./rep/KCHE.pdf,2512 КЧЭ ПЗ_final.pdf
+RTKMP,empty,0,,
+TGKBP,success,1,./rep/TGKBP.pdf,breport_2025-12-31.pdf
+VSYD,success,1,./rep/VSYD.pdf,Откорректированная ГБО за 2025.pdf
+AFLT,success,1,./rep/AFLT.pdf,Бухгалтерская отчетность за 2025 год.pdf
+BGESP,success,1,./rep/BGESP.pdf,"АО Богучанская ГЭС АЗ, Бух.отчетность за 2025 год.pdf"
+MRKU,success,1,./rep/MRKU.pdf,Бухгалтерская Отчетность_Россети Урал_2025.pdf
+RTSBP,success,1,./rep/RTSBP.pdf,Ростов_АЗ+Формы 1-4+пояснения+ПЗ _на 31.12.2025.pdf
+ORGN,merged,7,./rep/ORGN.pdf,ÄΓτ±Γ « ñó¿ªÑ¡¿¿ ñÑ¡Ñª¡δσ ßαÑñßΓó ºá 2025 ú.pdf; ÄΓτ±Γ « Σ¿¡á¡ß«óδσ αÑºπ½∞ΓáΓáσ ºá 2025 ú.pdf; ÄΓτ±Γ «í ¿º¼Ñ¡Ñ¡¿∩σ ¬á»¿Γá½á ºá 2025 ú.pdf; Å«∩ß¡¿ΓÑ½∞¡á∩ ºá»¿ß¬á 2025 ú.pdf; Å«∩ß¡Ñ¡¿Ñ ¬ «Γτ±Γ¡«ßΓ¿ ºá 2025 ú.pdf; Çπñ¿Γ«αß¬«Ñ ºá¬½ετÑ¡¿Ñ ÇÄ ºá 2025 ú«ñ.pdf; üπσúá½ΓÑαß¬¿⌐ íá½á¡ß ºá 2025 ú.pdf
+SFIN,success,1,./rep/SFIN.pdf,Годовая бухгалтерская отчетность (все формы) ПАО ЭсЭфАй за 2025 год.pdf
+TASB,success,1,./rep/TASB.pdf,Отчетность за 12 мес 2025г.pdf
+MRKC,success,1,./rep/MRKC.pdf,БФО_Россети Центр_РСБУ_2025 с аудиторским заключением.pdf
+EMGLP,success,1,./rep/EMGLP.pdf,ГБО с АЗ_ЭМ_2025.pdf
+GZES,success,1,./rep/GZES.pdf,Бухгалтерская отчетность ГЭС 2025.pdf
+TATNP,success,1,./rep/TATNP.pdf,PAO TATNEFT_RAR_AUDIT RPRT_2025.pdf
+NTZL,error,0,,Failed the read enough data: req=65536 got=108
+BAZA,success,1,./rep/BAZA.pdf,РСБУ_2025 ПАО ГК БАЗИС.pdf
+ARPOP,success,1,./rep/ARPOP.pdf,Аудиторское заключение.pdf
+LSRG,success,1,./rep/LSRG.pdf,LSR Group AAS & AR 2025.pdf
+RAGR,merged,4,./rep/RAGR.pdf,АЗ_ПАО Группа Русагро_подписанное.pdf; ПАО Русагро_БФО_2025.pdf; ПАО Русагро_Пояснительная записка_2025.pdf; ПАО Русагро_Приложение к Пояснит.записке_2025.pdf
+LSNG,success,1,./rep/LSNG.pdf,ГОДОВАЯ БУХГАЛТЕРСКАЯ (ФИНАНСОВАЯ) ОТЧЕТНОСТЬ ЗА 2025 ГОД_.pdf
+SNFGP,error,0,,Failed the read enough data: req=65536 got=135
+GAZP,success,1,./rep/GAZP.pdf,Годовая бухгалтерская (финансовая) отчетность ПАО Газпром за 2025 год.pdf
+MFGSP,success,1,./rep/MFGSP.pdf,Отчетность по РСБУ за 12 мес.2025 СН-МНГ.pdf
+SNFG,error,0,,Failed the read enough data: req=65536 got=135
+VSYDP,success,1,./rep/VSYDP.pdf,Откорректированная ГБО за 2025.pdf
+KESKP,merged,6,./rep/KESKP.pdf,АО КомиЭСК_АЗ_2025.pdf; АО КомиЭСК_ББ_2025.pdf; АО КомиЭСК_ОДДС_2025.pdf; АО КомиЭСК_ОИК_2025.pdf; АО КомиЭСК_ОФР_2025.pdf; АО КомиЭСК_ПЗ_2025.pdf
+SBER,success,1,./rep/SBER.pdf,РПБУ_Сбер_12м2025.pdf
+SAGOP,success,1,./rep/SAGOP.pdf,Бухгалтерская (финансовая) отчетность (годовая) за 2025 г..pdf
+OBNE,success,1,./rep/OBNE.pdf,Отчетность по РСБУ за 12 мес.2025 ОНГГ.pdf
+VNIPP,success,1,./rep/VNIPP.pdf,АЗ+Бухотчтеность АО ВНИПИгаздобыча за 2025 год.pdf
+YKENP,success,1,./rep/YKENP.pdf,ПАО Якутскэнерго АЗ_Отчетность за 2025 год.pdf
+RTLMP,success,1,./rep/RTLMP.pdf,ПАО РСМ_АЗ+отчетность_РСБУ_2025.pdf
+FESH,success,1,./rep/FESH.pdf,РСБУ ДВМП_Отчетность_АЗ_2025.pdf.pdf
+RTSB,success,1,./rep/RTSB.pdf,Ростов_АЗ+Формы 1-4+пояснения+ПЗ _на 31.12.2025.pdf
+JNOSP,success,1,./rep/JNOSP.pdf,Год. бух отчетность за 2025 год.pdf
+RTLM,success,1,./rep/RTLM.pdf,ПАО РСМ_АЗ+отчетность_РСБУ_2025.pdf
+LPSB,success,1,./rep/LPSB.pdf,Годовая бухгалтерская (финансовая) отчетность ПАО ЛЭСК за 2025 год с аудиторским заключением.pdf.pdf
+AVAN,success,1,./rep/AVAN.pdf,Годовая бухгалтерская финотчетность 2025 с аудитом.pdf
+MISBP,success,1,./rep/MISBP.pdf,Бухгалтерская отчетность за 2025 г..pdf
+ALRS,success,1,./rep/ALRS.pdf,АЗ АК Алроса ПАО 2025 раскрываемая.pdf
+ORFE,success,1,./rep/ORFE.pdf,Отчетность ПАО Орскнефтеоргсинтез 2025 с АЗ.pdf
+YKEN,success,1,./rep/YKEN.pdf,ПАО Якутскэнерго АЗ_Отчетность за 2025 год.pdf
+DGIT,success,1,./rep/DGIT.pdf,Аудиторское заключение и ГБО_АО_ДиМ_2025г..pdf
+TMTP,success,1,./rep/TMTP.pdf,АО ТМТП ГБО + Аудит 27.02.2026.pdf
+BRAD,success,1,./rep/BRAD.pdf,Годовая бухгалтерская отчетность (все формы).pdf
+KMTX,success,1,./rep/KMTX.pdf,Бухотчетность Комитекс АО за 2025 год.pdf
+MRKP,success,1,./rep/MRKP.pdf,Отчетность ПАО Россети Центр и Приволжье по РСБУза 2025 год.pdf
+RKKE,success,1,./rep/RKKE.pdf,Годовая бухгалтерская отченость за 2025г..pdf
+KZIZ,merged,6,./rep/KZIZ.pdf,0 АЗ ПАО КМЗ за 2025.pdf; 1 Бухгалтерский баланс 2025.pdf; 2 Отчет о финансовых результатах 2025.pdf; 3 Отчет об изменениях капитала 2025.pdf; 4 Отчет о движении денежных средств 2025.pdf; На сайт_Пояснительная записка за 2025.pdf
+PIKK,success,1,./rep/PIKK.pdf,АЗ_ПИК СЗ_А2025_БФО_05.03.2026.pdf
+VTGK,success,1,./rep/VTGK.pdf,ПАО Т Плюс_ГБО с АЗ_2025.pdf
+GAZS,success,1,./rep/GAZS.pdf,ЗАКЛЮЧЕНИЕ _ГАЗ-сервис_2025.pdf
+TTLK,success,1,./rep/TTLK.pdf,"Таттелеком,ПАО_2025_АЗ + бух.отчт.pdf"
+TZEPP,merged,2,./rep/TZEPP.pdf,Å«∩ß¡Ñ¡¿∩ ¬ íπσ..pdf; Çç 9867-1011 090226.pdf
+MTVG,success,1,./rep/MTVG.pdf,Годовая бухгалтерская отчетность за 2025 год.pdf
+BLGHP,merged,3,./rep/BLGHP.pdf,Å«∩ß¡Ñ¡¿∩ üÄ ÇÄ üòè 2025 ú..pdf; Çπñ¿Γ«αß¬«Ñ ºá¬½ετÑ¡¿Ñ ÇÄ üòè ºá 2025 ú«ñ.pdf; üÄ ÇÄ üòè 2025 ú.pdf
+IRKT,success,1,./rep/IRKT.pdf,Бухгалтерская отчетность 2025 год_Интерфакс.pdf
+KBSB,success,1,./rep/KBSB.pdf,Аудиторское заключение и Годовая бухгалтерская отчетность за 2025_год.pdf
+MRKK,success,1,./rep/MRKK.pdf,АЗ ГБО ПАО РСК за 2025 г..pdf
+HYDR,success,1,./rep/HYDR.pdf,ПАО РГ_Бух.отчет_АЗ_2025.pdf
+KUZB,success,1,./rep/KUZB.pdf,Аудиторское заключение и обобщенная годовая финансовая отчетность за 2024 год.pdf
+MAGN,success,1,./rep/MAGN.pdf,MMK_Годовая отчетность по РСБУ за 2025 год_.pdf
+MFGS,success,1,./rep/MFGS.pdf,Отчетность по РСБУ за 12 мес.2025 СН-МНГ.pdf
+HEAD,success,1,./rep/HEAD.pdf,МКПАО ХХ РСБУ БО и АЗ 2025.pdf
+TNSE,success,1,./rep/TNSE.pdf,"ГБО, АЗ ГК ТНС энерго 31.12.2025.pdf"
+VARNP,success,1,./rep/VARNP.pdf,Бухгалтерская отчетность ПАО Варьеганнефть за 2025 год.pdf
+KZIZP,merged,6,./rep/KZIZP.pdf,0 АЗ ПАО КМЗ за 2025.pdf; 1 Бухгалтерский баланс 2025.pdf; 2 Отчет о финансовых результатах 2025.pdf; 3 Отчет об изменениях капитала 2025.pdf; 4 Отчет о движении денежных средств 2025.pdf; На сайт_Пояснительная записка за 2025.pdf
+GSGZ,success,1,./rep/GSGZ.pdf,Годовая бухгалтерская отчетность за 2025 год.pdf
+APRI,success,1,./rep/APRI.pdf,Отчетность_АПРИ_РСБУ_2025.pdf
+JNOS,success,1,./rep/JNOS.pdf,Год. бух отчетность за 2025 год.pdf
+OZON,success,1,./rep/OZON.pdf,МКПАО Озон 2025 РСБУ.pdf
+NNSBP,success,1,./rep/NNSBP.pdf,Бухгалтерская отчетность_31122025 АЗ.pdf
+MRKS,success,1,./rep/MRKS.pdf,Бухг_отчетность_Россети Сибирь_РСБУ_2025.pdf
+SARE,success,1,./rep/SARE.pdf,Аудиторское заключение_РСБУ_Саратовэнерго_2025.pdf
+MAGE,success,1,./rep/MAGE.pdf,АЗ МЭ 2025_final.pdf
+GEMA,success,1,./rep/GEMA.pdf,РСБУ_ММЦБ_12m2025.pdf
+MMMZ,success,1,./rep/MMMZ.pdf,РСБУ_ММК-Метиз 2025.pdf
+BMSM,merged,3,./rep/BMSM.pdf,АЗ и отчетность_АО БСМ 2025_18.03_compressed.pdf; АО_БСМ_ГБО_Формы 1- 4_11.03.2026_compressed.pdf; АО_БСМ_Пояснения_11.03.2026_compressed.pdf
+YRSB,success,1,./rep/YRSB.pdf,Ярославль бухгалтерская отчетность 2025 год.pdf
+VARN,success,1,./rep/VARN.pdf,Бухгалтерская отчетность ПАО Варьеганнефть за 2025 год.pdf
+LEOG,success,1,./rep/LEOG.pdf,Аудиторское заключение за 2025.pdf
+SLEN,success,1,./rep/SLEN.pdf,АЗ+Отчетность РСБУ 2025 Сахалинэнерго.pdf
+FLOT,success,1,./rep/FLOT.pdf,Бухгалтерская (финансовая) отчетность за 2025 год.pdf
+PHOR,success,1,./rep/PHOR.pdf,АЗ_БФО_ФосАгро_2025.pdf
+BSPB,success,1,./rep/BSPB.pdf,БСПБ РПБУ 2025 c аудиторским заключением.pdf
+NOMP,success,1,./rep/NOMP.pdf,Годовая бухгалтерская отчетность Новошип РСБУ 2025.pdf
+NKHP,success,1,./rep/NKHP.pdf,Бухгалтерская отчетность НКХП_2025.pdf
+UNAC,success,1,./rep/UNAC.pdf,ГБФО ОАК_2025_с ограничением.pdf
+GCHE,success,1,./rep/GCHE.pdf,ПАО Черкизово РСБУ 2025 год.pdf
+TORS,success,1,./rep/TORS.pdf,Бухгалтерская отчетность Россети Томск сформированная по РСБУ за 2025 год с аудит.заключением.pdf
+MOEX,success,1,./rep/MOEX.pdf,Бухгалтерская (финансовая) отчетность за 2025 обобщенная.pdf
+URAG,success,1,./rep/URAG.pdf,3. Годовая бухгалтерская (финансовая) отчетность ПАО Ураласбест за 2025 год и аудиторское заключение о ней_compressed.pdf
+KRSBP,success,1,./rep/KRSBP.pdf,БО_ПАО Красноярскэнергосбыт 2025 (1).pdf
+KESK,merged,6,./rep/KESK.pdf,АО КомиЭСК_АЗ_2025.pdf; АО КомиЭСК_ББ_2025.pdf; АО КомиЭСК_ОДДС_2025.pdf; АО КомиЭСК_ОИК_2025.pdf; АО КомиЭСК_ОФР_2025.pdf; АО КомиЭСК_ПЗ_2025.pdf
+MSRS,success,1,./rep/MSRS.pdf,Отчетность РСБУ_РМР_2025.pdf
+RGSS,success,1,./rep/RGSS.pdf,ОСБУ - РГС - 2025 (для публикации).pdf
+RUAL,success,1,./rep/RUAL.pdf,Отчетность_РСБУ_МКПАО РУСАЛ_2025.pdf
+VSEH,success,1,./rep/VSEH.pdf,2025_ПАО ВИ.ру РСБУ.pdf
+PLZL,success,1,./rep/PLZL.pdf,470 Полюс (2025) (АЗ) ФЭ.PDF
+SLAV,success,1,./rep/SLAV.pdf,Отчетность_Славнефть_12 мес 2025.pdf
+OMZZP,success,1,./rep/OMZZP.pdf,Отчетность ПАО ОМЗ РСБУ.pdf
+DELI,success,1,./rep/DELI.pdf,RAS-31.12.2025_Carsharing Russia PJSC_Financial_statements.pdf
+IRAO,success,1,./rep/IRAO.pdf,Аудиторское заключение ПАО Интер РАО РСБУ 2025.pdf
+BLGH,merged,3,./rep/BLGH.pdf,Å«∩ß¡Ñ¡¿∩ üÄ ÇÄ üòè 2025 ú..pdf; Çπñ¿Γ«αß¬«Ñ ºá¬½ετÑ¡¿Ñ ÇÄ üòè ºá 2025 ú«ñ.pdf; üÄ ÇÄ üòè 2025 ú.pdf
+TATN,success,1,./rep/TATN.pdf,PAO TATNEFT_RAR_AUDIT RPRT_2025.pdf
+LEAS,success,1,./rep/LEAS.pdf,2025.12.31 LC Europlan PJSC BS Pnl RAS.pdf
+TZEP,merged,2,./rep/TZEP.pdf,Å«∩ß¡Ñ¡¿∩ ¬ íπσ..pdf; Çç 9867-1011 090226.pdf
+TORSP,success,1,./rep/TORSP.pdf,Бухгалтерская отчетность Россети Томск сформированная по РСБУ за 2025 год с аудит.заключением.pdf
+MRKV,success,1,./rep/MRKV.pdf,Аудиторское заключение РСБУ_Россети Волга_2025.pdf
+SAREP,success,1,./rep/SAREP.pdf,Аудиторское заключение_РСБУ_Саратовэнерго_2025.pdf
+NKSH,success,1,./rep/NKSH.pdf,Бухгалтерская отчетность и Аудиторское заключение ПАО Нижнекамскшина_2025.pdf
+TTMZ,success,1,./rep/TTMZ.pdf,"Тутаевский моторный завод,ПАО_2025_АЗ бух.отчет.pdf"
+VGSB,success,1,./rep/VGSB.pdf,Волгоградэнергосбыт 2.pdf
+KRKOP,merged,2,./rep/KRKOP.pdf,Годовая бухгалтерская отчетность 2025г.pdf; Справочная информация.pdf
+ELST,success,1,./rep/ELST.pdf,Аудит+ГБО 2025.pdf
+BGES,success,1,./rep/BGES.pdf,"АО Богучанская ГЭС АЗ, Бух.отчетность за 2025 год.pdf"
